@@ -1,0 +1,6 @@
+{
+  "name": "Gharana Tiffin",
+  "description": "Artisanal daily Indian tiffin meal delivery with GSAP ScrollTrigger animations, WCAG 2.1 AA accessibility, persistent theme preferences, and secure authentication.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
